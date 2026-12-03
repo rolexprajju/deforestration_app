@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth - Save Trees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌳 Green Earth</h1>
+    <p id="tagline">Save Trees, Save Life, Save Earth</p>
+
+    <select id="language" onchange="changeLanguage()">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+        <option value="te">తెలుగు</option>
+        <option value="ta">தமிழ்</option>
+        <option value="ml">മലയാളം</option>
+    </select>
+</header>
+
+<section class="hero">
+    <h2 id="heroTitle">Protect Our Forests!</h2>
+    <p id="heroText">
+        Forests are the lungs of our planet.
+        Stop deforestation and protect nature.
+    </p>
+    <button onclick="scrollToSection('report')" id="reportBtn">
+        Report Tree Cutting
+    </button>
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2>🌲</h2>
+        <h3 id="pledgeCount">0</h3>
+        <p id="pledgeLabel">Tree Planting Pledges</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>🚨</h2>
+        <h3 id="reportCount">0</h3>
+        <p id="reportLabel">Reports Submitted</p>
+    </div>
+</section>
+
+<section class="content">
+    <h2 id="aboutTitle">Why Save Trees?</h2>
+    <p id="aboutText">
+        Trees provide oxygen, protect wildlife, reduce pollution
+        and help maintain the Earth's climate. Deforestation
+        destroys habitats and damages our environment.
+    </p>
+</section>
+
+<section class="content" id="report">
+    <h2 id="reportTitle">🚨 Report Illegal Tree Cutting</h2>
+
+    <form id="reportForm">
+        <input type="text" id="reporter"
+            placeholder="Your Name" required>
+
+        <input type="text" id="location"
+            placeholder="Location of Tree Cutting" required>
+
+        <textarea id="details"
+            placeholder="Describe the problem..."
+            required></textarea>
+
+        <button type="submit" id="submitReport">
+            Submit Report
+        </button>
+    </form>
+
+    <p id="reportMessage"></p>
+</section>
+
+<section class="content">
+    <h2 id="plantTitle">🌱 Take a Tree Planting Pledge</h2>
+    <p id="plantText">
+        Promise to plant and care for a tree.
+        Every tree makes a difference!
+    </p>
+
+    <button onclick="takePledge()" id="pledgeBtn">
+        I Promise to Plant a Tree
+    </button>
+
+    <p id="pledgeMessage"></p>
+</section>
+
+<section class="content">
+    <h2 id="tipsTitle">🌍 Ways to Save Forests</h2>
+    <ul id="tipsList">
+        <li>Plant more trees.</li>
+        <li>Reduce paper wastage.</li>
+        <li>Recycle paper products.</li>
+        <li>Protect wildlife habitats.</li>
+        <li>Report illegal tree cutting to authorities.</li>
+    </ul>
+</section>
+
+<footer>
+    <h3>🌳 Green Earth</h3>
+    <p id="footerText">Together We Can Save Our Planet!</p>
+    <p>© 2026 Green Earth Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

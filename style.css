@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf7e8;
+    color: #183b25;
+}
+
+header {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header select {
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    background:
+      linear-gradient(rgba(0,50,20,.65), rgba(0,50,20,.65)),
+      url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1400")
+      center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #14532d;
+    transform: scale(1.04);
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 15px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    width: 240px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #15803d;
+    margin: 10px;
+}
+
+.content {
+    background: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+    width: 90%;
+}
+
+.content h2 {
+    color: #166534;
+    margin-bottom: 18px;
+}
+
+.content p, li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+li {
+    margin-left: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #b5cdb7;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#reportMessage, #pledgeMessage {
+    margin-top: 15px;
+    color: #15803d;
+    font-weight: bold;
+}
+
+footer {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .stats {
+        flex-direction: column;
+        align-items: center;
+    }
+}
